@@ -1,0 +1,175 @@
+/* src/styles/index.css */
+
+/* General body styling */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+/* Navbar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e88e5;
+  color: #fff;
+  padding: 1rem 2rem;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 1rem;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Container for forms and dashboard */
+.form-container, .dashboard, .user-dashboard {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 1rem;
+  color: #1e88e5;
+  text-align: center;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+thead {
+  background-color: #1e88e5;
+  color: white;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Buttons */
+button {
+  padding: 6px 12px;
+  margin: 2px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Specific button colors */
+button.approve {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+button.reject {
+  background-color: #f44336;
+  color: #fff;
+}
+
+button.request-return {
+  background-color: #ff9800;
+  color: #fff;
+}
+
+button.confirm-return {
+  background-color: #1e88e5;
+  color: #fff;
+}
+
+/* Form inputs */
+input, select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  border-color: #1e88e5;
+  outline: none;
+}
+
+/* Form buttons */
+.form-container button {
+  width: 100%;
+  background-color: #1e88e5;
+  color: #fff;
+  padding: 10px 0;
+  font-size: 16px;
+  margin-top: 0.5rem;
+}
+
+/* Links */
+.form-container p {
+  text-align: center;
+}
+
+.form-container p a {
+  color: #1e88e5;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.form-container p a:hover {
+  text-decoration: underline;
+}
+
+/* Error messages */
+.error {
+  color: red;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard, .form-container, .user-dashboard {
+    padding: 1rem;
+    margin: 1rem;
+  }
+
+  th, td {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  button {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+}
